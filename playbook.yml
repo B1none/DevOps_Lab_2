@@ -1,0 +1,17 @@
+---
+- name: Setup Web Server on Clone
+  hosts: targets
+  become: yes
+  gather_facts: no  # Це значно прискорить запуск
+  tasks:
+    - name: Install Nginx
+      apt:
+        name: nginx
+        state: latest
+        update_cache: yes
+
+    - name: Ensure Nginx is running
+      systemd:
+        name: nginx
+        state: started
+        enabled: yes
