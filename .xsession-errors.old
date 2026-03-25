@@ -1,0 +1,116 @@
+Xsession: X session started for admin at Çar 25 Mar 2026 18:58:31 EET
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+dbus-update-activation-environment: setting DISPLAY=:0
+dbus-update-activation-environment: setting XAUTHORITY=/home/admin/.Xauthority
+localuser:admin being added to access control list
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting USER=admin
+dbus-update-activation-environment: setting XDG_SESSION_TYPE=x11
+dbus-update-activation-environment: setting HOME=/home/admin
+dbus-update-activation-environment: setting DESKTOP_SESSION=cinnamon
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+dbus-update-activation-environment: setting IM_CONFIG_PHASE=1
+dbus-update-activation-environment: setting LOGNAME=admin
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+dbus-update-activation-environment: setting PATH=/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games
+dbus-update-activation-environment: setting GTK3_MODULES=xapp-gtk3-module
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/1000
+dbus-update-activation-environment: setting DISPLAY=:0
+dbus-update-activation-environment: setting LANG=crh_UA.UTF-8
+dbus-update-activation-environment: setting XDG_SESSION_DESKTOP=cinnamon
+dbus-update-activation-environment: setting XAUTHORITY=/home/admin/.Xauthority
+dbus-update-activation-environment: setting XDG_GREETER_DATA_DIR=/var/lib/lightdm/data/admin
+dbus-update-activation-environment: setting SHELL=/bin/bash
+dbus-update-activation-environment: setting GDMSESSION=cinnamon
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/1000/gnupg/S.gpg-agent:0:1
+dbus-update-activation-environment: setting PWD=/home/admin
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/home/admin/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share
+discover_other_daemon: 1GNOME_KEYRING_CONTROL=/run/user/1000/keyring
+discover_other_daemon: 1discover_other_daemon: 1GNOME_KEYRING_CONTROL=/run/user/1000/keyring
+GNOME_KEYRING_CONTROL=/run/user/1000/keyring
+SSH_AUTH_SOCK=/run/user/1000/keyring/ssh
+[cinnamon-settings-daemon-smartcard] Failed to start: no suitable smartcard driver could be found
+[cinnamon-settings-daemon-smartcard] Failed to start: no suitable smartcard driver could be found
+dbus-daemon[1375]: Activating service name='org.a11y.atspi.Registry' requested by ':1.0' (uid=1000 pid=1391 comm="/usr/bin/csd-keyboard")
+dbus-daemon[1375]: Successfully activated service 'org.a11y.atspi.Registry'
+SpiRegistry daemon is running with well-known name - org.a11y.atspi.Registry
+/usr/bin/cinnamon-launcher:56: DeprecationWarning: This process (pid=1553) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.cinnamon_pid = os.fork()
+Cjs-Message: 18:58:38.532: JS LOG: About to start Cinnamon (X11 backend)
+Cjs-Message: 18:58:38.838: JS LOG: [LookingGlass/info] Cinnamon.AppSystem.get_default() started in 0 ms
+Cjs-Message: 18:58:38.847: JS LOG: [LookingGlass/info] loading user theme: /usr/share/themes/Mint-Y-Dark-Aqua/cinnamon/cinnamon.css
+Cjs-Message: 18:58:38.891: JS LOG: [LookingGlass/info] added icon directory: /usr/share/themes/Mint-Y-Dark-Aqua/cinnamon
+Cjs-Message: 18:58:39.262: JS LOG: [LookingGlass/info] NetworkManager agent: enabled
+Cjs-Message: 18:58:39.277: JS LOG: [LookingGlass/info] Polkit agent: enabled
+Cjs-Message: 18:58:39.278: JS LOG: [LookingGlass/info] SSH agent: enabled
+Cjs-Message: 18:58:39.303: JS LOG: [LookingGlass/info] loaded at Wed Mar 25 2026 18:58:39 GMT+0200 (GMT+02:00)
+Cjs-Message: 18:58:39.303: JS LOG: Cinnamon started at Wed Mar 25 2026 18:58:39 GMT+0200 (GMT+02:00)
+Cjs-Message: 18:58:39.336: JS LOG: [LookingGlass/info] ExtensionSystem started in 2 ms
+Cjs-Message: 18:58:39.336: JS LOG: [LookingGlass/info] DeskletManager started in 1 ms
+Cjs-Message: 18:58:39.336: JS LOG: [LookingGlass/info] SearchProviderManager started in 1 ms
+
+(csd-color:1376): csd-color-WARNING **: 18:58:39.502: failed to get edid: unable to get EDID for output
+Cjs-Message: 18:58:39.548: JS LOG: [LookingGlass/info] Loaded applet separator@cinnamon.org in 65 ms
+
+(csd-color:1376): csd-color-WARNING **: 18:58:39.564: unable to get EDID for xrandr-Virtual1: unable to get EDID for output
+Cjs-Message: 18:58:39.569: JS LOG: [LookingGlass/info] Loaded applet removable-drives@cinnamon.org in 21 ms
+
+** (at-spi2-registryd:1460): WARNING **: 18:58:39.925: Failed to register client: GDBus.Error:org.gnome.SessionManager.AlreadyRegistered: Unable to register client
+
+** (at-spi2-registryd:1460): WARNING **: 18:58:39.926: Unable to register client with session manager
+Cjs-Message: 18:58:40.104: JS LOG: [LookingGlass/info] Loaded applet printers@cinnamon.org in 402 ms
+Cjs-Message: 18:58:40.150: JS LOG: [LookingGlass/info] Role locked: notifications
+Cjs-Message: 18:58:40.160: JS LOG: [LookingGlass/info] Loaded applet notifications@cinnamon.org in 51 ms
+Cjs-Message: 18:58:40.231: JS LOG: [LookingGlass/info] Loaded applet favorites@cinnamon.org in 71 ms
+Cannot register authentication agent: GDBus.Error:org.freedesktop.PolicyKit1.Error.Failed: An authentication agent already exists for the given subject
+Cjs-Message: 18:58:40.407: JS LOG: [LookingGlass/info] Loaded applet calendar@cinnamon.org in 173 ms
+Cjs-Message: 18:58:40.412: JS LOG: [LookingGlass/info] Role locked: tray
+Cjs-Message: 18:58:40.437: JS LOG: [LookingGlass/info] Loaded applet systray@cinnamon.org in 30 ms
+Cjs-Message: 18:58:40.462: JS LOG: [LookingGlass/info] Role locked: panellauncher
+Cjs-Message: 18:58:40.462: JS LOG: [LookingGlass/info] Role locked: windowattentionhandler
+Cjs-Message: 18:58:40.466: JS LOG: [LookingGlass/info] Monitor Watch List updated: [0]
+Cjs-Message: 18:58:40.467: JS LOG: [LookingGlass/info] Loaded applet grouped-window-list@cinnamon.org in 30 ms
+Cjs-Message: 18:58:40.509: JS LOG: [LookingGlass/info] Loaded applet cornerbar@cinnamon.org in 40 ms
+Cjs-Message: 18:58:40.677: JS LOG: [LookingGlass/info] Loaded applet keyboard@cinnamon.org in 168 ms
+Cjs-Message: 18:58:40.782: JS LOG: [LookingGlass/info] Loaded applet xapp-status@cinnamon.org in 104 ms
+Cjs-Message: 18:58:40.831: JS LOG: [LookingGlass/info] Loaded applet power@cinnamon.org in 49 ms
+Cjs-Message: 18:58:41.031: JS LOG: [LookingGlass/info] Loaded applet sound@cinnamon.org in 199 ms
+Cjs-Message: 18:58:41.187: JS LOG: [LookingGlass/info] Loaded applet network@cinnamon.org in 156 ms
+Cjs-Message: 18:58:41.519: JS LOG: [LookingGlass/info] Loaded applet menu@cinnamon.org in 332 ms
+Cjs-Message: 18:58:41.520: JS LOG: [LookingGlass/info] AppletManager started in 2216 ms
+Cjs-Message: 18:58:41.531: JS LOG: [LookingGlass/info] Cinnamon took 2999 ms to start
+Nemo-Message: 18:58:41.629: nemo-desktop: session is cinnamon, establishing proxy
+Cjs-Message: 18:58:41.671: JS LOG: Unknown network device type, is 32
+blueman-applet 18.58.41 WARNING  PluginManager:153 __load_plugin: Not loading DhcpClient because its conflict has higher priority
+blueman-applet 18.58.41 WARNING  PluginManager:153 __load_plugin: Not loading PPPSupport because its conflict has higher priority
+Cjs-Message: 18:58:42.567: JS LOG: [LookingGlass/info] GPU offload supported: false
+Cjs-Message: 18:58:43.052: JS LOG: Enabling WindowAttentionHandler
+Cjs-Message: 18:58:43.284: JS LOG: calendar@cinnamon.org: Calendar events supported.
+Purging unused flatpaks
+Nothing unused to uninstall
+
+Installing new theme to match local theme
+Cjs-Message: 18:59:50.800: JS LOG: [LookingGlass/info] Adding XAppStatusIcon: mintUpdate.py (:1.76/org/x/StatusIcon/Icon)
+found lang crh
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/blueman/plugins/applet/TransferService.py", line 235, in _on_dbus_name_appeared
+    self._manager = Manager()
+                    ~~~~~~~^^
+  File "/usr/lib/python3/dist-packages/blueman/gobject.py", line 11, in __call__
+    cls._instance = super().__call__(*args, **kwargs)
+                    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/blueman/bluez/obex/Manager.py", line 29, in __init__
+    self._object_manager = Gio.DBusObjectManagerClient.new_for_bus_sync(
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        Gio.BusType.SESSION, Gio.DBusObjectManagerClientFlags.NONE,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.__bus_name, '/', None, None, None)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+gi.repository.GLib.GError: g-io-error-quark: Timeout was reached (24)
+blueman-applet 18.59.55 WARNING  DiscvManager:122 update_menuitems: warning: Adapter is None
+Cjs-Message: 19:00:10.572: JS LOG: [LookingGlass/info] Adding XAppStatusIcon: mintreport (:1.78/org/x/StatusIcon/Icon)
+Cjs-Message: 19:00:10.581: JS LOG: [LookingGlass/info] Adding XAppStatusIcon: process-monitor (:1.78/org/x/StatusIcon/Icon_1)
+found lang crh
